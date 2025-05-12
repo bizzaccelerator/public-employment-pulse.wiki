@@ -1,4 +1,4 @@
-# Tutorial for reproducing the project
+# Welkome to the wiki
 
 Here bellow you can find a series of steps that allows you to reproduce this project. The requirements for this project are:
 
