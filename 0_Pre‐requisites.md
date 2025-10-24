@@ -1,8 +1,8 @@
-# 📦 MLOps Project Prerequisites: Your Setup Checklist
-Before diving into your MLOps project, you'll need to complete three essential setup steps. This guide will walk you through each one to ensure you're ready for the journey ahead.
+# 📦 Data Engineering Project Prerequisites: Your Setup Checklist
+Before diving into the Data Engineering project, you'll need to complete three essential setup steps. This guide will walk you through each one to ensure you're ready for the journey ahead.
 
 ### What You'll Need to Get Started
-To successfully launch your MLOps project, you must have these three components properly configured:
+To successfully launch The DE project, you must have these three components properly configured:
 
 - I. Google Cloud Platform Foundation: Set up and secure your GCP account with proper project configuration, billing, and security measures.
 - II. Terraform Installation: Install Terraform to manage your cloud infrastructure as code, enabling consistent and reproducible deployments.
