@@ -1,3 +1,3 @@
 - [Welcome!](Home)
 - [0. Pre‐requisites](0_Pre‐requisites)
-- [1. About the data](1_Data)
+- [1. Infraestructure deployment](1_Infrastructure)
