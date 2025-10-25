@@ -136,9 +136,9 @@ After completing these steps, you'll have:
 - A secure Google Cloud account with proper authentication
 - Billing set up with budget monitoring
 - Basic security controls in place
-- Foundation ready for creating your first MLOps project
+- Foundation ready for creating your DE project
 
-The next step would be creating your first project and enabling the specific APIs needed for MLOps work (which we can cover next if you'd like).
+The next step would be creating your first project and enabling the specific APIs needed for DE work (which we can cover next if you'd like).
 Remember: Security isn't a one-time setup. Regularly review your settings, monitor billing alerts, and keep your recovery information updated.
 
 
