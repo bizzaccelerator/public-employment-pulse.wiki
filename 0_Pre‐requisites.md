@@ -154,3 +154,32 @@ We use it because it:
 - Works with modules (our repo has modules for MLflow, Kestra, GCS, etc.).
 
 ## How to Install in Windows?
+
+The recommended mechanism is installing terraform by using a terraform binary file through WSL. It can be done by following this steps:
+
+### Part 1: Installing and Configuring WSL
+
+**Step 1: Check Windows Version**
+You need Windows 10 version 2004+ (Build 19041+) or Windows 11.
+To check your version:
+1. Press `Win + R`
+2. Type `winver` and press Enter
+3. Check the version number
+
+**Step 2: Install WSL**
+Open PowerShell or Command Prompt as Administrator:
+1. Right-click Start menu
+2. Select "Windows Terminal (Admin)" or "PowerShell (Admin)"
+
+Then Run:
+```
+wsl --install
+```
+
+This installs:
+
+- WSL 2
+- Ubuntu (default distribution)
+- Virtual Machine Platform
+
+Restart your computer when prompted.
