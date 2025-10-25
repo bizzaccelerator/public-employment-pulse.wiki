@@ -9,12 +9,13 @@ To successfully launch The DE project, you must have these three components prop
 - III. Google Cloud CLI Setup: Install and configure the Google Cloud CLI (gcloud) to interact with GCP services directly from your command line.
 
 ### Ready to Begin?
-Follow the detailed instructions below for each prerequisite. Complete them in order, as each step builds upon the previous one. Once finished, you'll have a solid foundation for building robust MLOps pipelines on Google Cloud Platform.
+Follow the detailed instructions below for each prerequisite. Complete them in order, as each step builds upon the previous one. Once finished, you'll have a solid foundation for building robust pipelines on Google Cloud Platform.
 
 # I. GCP Account & Project Setup
 
-Set up a GCP account with billing enabled and create a dedicated project for your MLOps workloads. 
+Set up a GCP account with billing enabled and create a dedicated project for your data workloads. 
 
 ```
 This instructions are useful by the time of publishing. 
 ```
+
