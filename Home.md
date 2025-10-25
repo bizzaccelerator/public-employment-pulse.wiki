@@ -14,6 +14,6 @@ The wiki is structured to help you navigate efficiently:
 - _Continuous Integration:_ Understand the automation and quality assurance mechanisms that ensure stable delivery.
 - _Usage & FAQ:_ Access practical examples, command references, and answers to common questions.
 
-Together, these sections form a cohesive narrative of how modern DevOps practices transform raw data into actionable intelligence — from concept to deployment, and from deployment to continuous improvement.
+Together, these sections form a cohesive narrative of how modern Data Management practices transform raw data into actionable intelligence — from concept to deployment, and from deployment to continuous improvement.
 
 Start exploring and discover how each element contributes to a robust, automated, and scalable data engineering workflow.
