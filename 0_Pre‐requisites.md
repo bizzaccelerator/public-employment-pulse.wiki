@@ -160,14 +160,19 @@ The recommended mechanism is installing terraform by using a terraform binary fi
 ### Part 1: Installing and Configuring WSL
 
 **Step 1: Check Windows Version**
+
 You need Windows 10 version 2004+ (Build 19041+) or Windows 11.
+
 To check your version:
+
 1. Press `Win + R`
 2. Type `winver` and press Enter
 3. Check the version number
 
 **Step 2: Install WSL**
+
 Open PowerShell or Command Prompt as Administrator:
+
 1. Right-click Start menu
 2. Select "Windows Terminal (Admin)" or "PowerShell (Admin)"
 
@@ -183,3 +188,111 @@ This installs:
 - Virtual Machine Platform
 
 Restart your computer when prompted.
+
+**Step 3: Update Your Ubuntu System**
+
+In the Ubuntu terminal that just opened, run:
+
+```bash
+sudo apt update && sudo apt upgrade -y
+```
+Enter your password when prompted.
+
+**Step 4: Install Essential Tools**
+
+```bash
+sudo apt install -y wget curl unzip git
+```
+
+### Part 2: Installing Terraform in WSL (Bash Terminal)
+
+Now that WSL is ready, let's install Terraform.
+
+**Step 1: Open Your Bash Terminal**
+
+If you closed Ubuntu, reopen it:
+
+- Search for "Ubuntu" in Windows Start menu, OR
+- Open Windows Terminal and select Ubuntu from the dropdown
+
+**Step 2: Download Terraform Binary**
+
+```bash
+# Navigate to temp directory
+cd /tmp
+
+# Download Terraform (check for latest version at releases.hashicorp.com/terraform)
+wget https://releases.hashicorp.com/terraform/1.9.8/terraform_1.9.8_linux_amd64.zip
+```
+
+To find the latest version:
+
+```bash 
+curl -s https://checkpoint-api.hashicorp.com/v1/check/terraform | grep -o '"current_version":"[^"]*"' | cut -d'"' -f4
+```
+
+Then update the wget URL with the latest version number.
+
+**Step 3: Unzip the Binary**
+
+```bash
+unzip terraform_1.9.8_linux_amd64.zip
+```
+
+You should see: `Archive:  terraform_1.9.8_linux_amd64.zip` followed by `inflating: terraform`.
+
+**Step 4: Move to System Path**
+
+```bash
+sudo mv terraform /usr/local/bin/
+```
+
+Enter your password when prompted.
+
+**Step 5: Set Execute Permissions**
+
+```bash 
+sudo chmod +x /usr/local/bin/terraform
+```
+
+**Step 6: Verify Installation**
+
+```bash
+terraform --version
+```
+
+Expected output:
+```bash
+Terraform v1.9.8
+on linux_amd64
+```
+
+**Step 7: Clean Up**
+
+```bash
+rm /tmp/terraform_1.9.8_linux_amd64.zip
+```
+
+# III. Install Google Cloud CLI (gcloud)
+
+## Why gcloud CLI?
+
+The Google Cloud CLI is needed to:
+- Authenticate Terraform and other tools with your GCP account.
+- Manage GCP resources directly from your terminal.
+- Run diagnostic and test commands (e.g., gcloud sql connect, gcloud run services list).
+- Automate project setup, IAM roles, and permissions.
+
+## How to Install gcloud in Windows?
+
+1. Download the installer from Google Cloud SDK Installer
+2. Run the .exe installer → follow the setup wizard.
+3. Restart your PowerShell or CMD.
+4. Verify installation:
+```
+gcloud version
+```
+5. Initialize gcloud: After installation, log in and set your GCP project:
+```
+gcloud auth login     #And follow the instructions
+```
