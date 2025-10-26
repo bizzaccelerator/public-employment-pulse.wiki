@@ -77,13 +77,13 @@ infra_terraform /
 1. Clone the repo:
 
 ```bash
-git clone https://github.com/bizzaccelerator/corn-yield-prediction.git
+git clone https://github.com/bizzaccelerator/public-employment-pulse.git
 ```
 
 2. Move to infrastructure directory:
 
 ```bash
-cd mlops-gcp-infra/
+cd infra_terraform/
 ```
 
 3. Manually create a bucket for terraform backend storage:
@@ -122,3 +122,23 @@ In case the project is no longer needed, use this command:
 terraform destroy -var-file="variables.tfvars" -auto-approve
 ```
 
+## II. How to Test the Deployment
+
+Comprehensive testing procedures to validate your infrastructure deployment. You'll learn to verify connectivity, test service integrations, validate security configurations, and run end-to-end health checks to confirm your environment is production-ready.
+
+- Storage (GCS):
+```bash
+gsutil ls gs://<your-bucket-name>
+```
+
+- Database (Cloud SQL PostgreSQL):
+```bash
+gcloud sql instances describe <instance-name>
+gcloud sql connect <instance-name> --user=postgres
+```
+
+- Cloud Run Services:
+```bash
+gcloud run services list --region=<region>
+```
+Then, you should see a list like this:
