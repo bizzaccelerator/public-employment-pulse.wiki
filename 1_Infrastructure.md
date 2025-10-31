@@ -143,7 +143,7 @@ gcloud run services list --region=<region>
 ```
 Then, you should see a list like this:
 
-![terminal]()
+![terminal](https://github.com/bizzaccelerator/public-employment-pulse/blob/development/assets/services.png)
 
 - IAM:
 ```bash
