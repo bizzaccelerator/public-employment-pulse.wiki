@@ -28,3 +28,10 @@ terraform output
 ```
 Then, you will get an output like this from terminal:
 ![terminal_outputs](https://github.com/bizzaccelerator/public-employment-pulse/blob/main/assets/terminal.png)
+
+### Creating permanent buckets
+Permanent storage buckets are provisioned prior to running the data management workflows to support future data access. The monthly cleaned raw data is stored in a Google Cloud Storage (GCS) bucket at:
+
+```bash
+gsutil mb gs://employment-agency-operational-data
+```
