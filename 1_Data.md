@@ -129,7 +129,7 @@ The schema used found in each raw file is:
 | Nivel Educativo        | String                        | Highest educational level attained                       | Técnico                                           | Categorical                               |
 | Barrio                 | String                        | Neighborhood of residence                                | Rebolo                                            | Free-text categorical                     |
 | Teléfono               | String                        | Contact phone number                                     | 3001234567                                        | Stored as text                            |
-| Correo Electrónico     | String                        | Email address                                            | [[juanperez@gmail.com](mailto:juanperez@gmail.com)](mailto:juanperez@gmail.com) | Personally identifiable information (PII) |
+| Correo Electrónico     | String                        | Email address                                            | juanperez@gmail.com | Personally identifiable information (PII) |
 | Estado Laboral         | String                        | Current employment status                                | Desempleado                                       | Categorical                               |
 | Tipo de Orientación    | String                        | Type of occupational guidance provided                   | Orientación Individual                            | Categorical                               |
 | Modalidad              | String                        | Modality of service (virtual/presential)                 | Presencial                                        | Categorical                               |
@@ -141,7 +141,25 @@ The schema used found in each raw file is:
 
 ### Job placement Indicators:
 
-
+| Column Name | Type | Description | Example Value | Notes
+-- | -- | -- | -- | --
+No. | Integer | Sequential record identifier | 1 | Numeric index
+Año | Integer | Year of record | 2024 | Temporal dimension (2024–2026)
+Mes | Integer | Month of record | 1 | Values from 1 to 12
+Fecha Orientación | String (Datetime recommended) | Date when the occupational guidance service was delivered | 10/02/2024 | Should be converted to datetime
+Tipo Documento | String | Type of identification document | Cédula de Ciudadanía | Categorical
+Número Documento | String | Identification number of the job seeker | 1043665968 | Stored as text to preserve formatting
+Nombres | String | First names of the individual | MARÍA JOSÉ | Typically uppercase
+Apellidos | String | Last names of the individual | RODRÍGUEZ PÉREZ | Typically uppercase
+Sexo | String | Gender of the individual | F | Categorical (F/M/Other)
+Edad | Integer | Age at the time of orientation | 26 | Numeric
+Nivel Educativo | String | Highest level of education attained | Profesional | Categorical
+Canal de Atención | String | Service delivery channel | Presencial | Categorical
+Tipo de Orientación | String | Type of occupational guidance provided | Individual | Categorical
+Profesional Orientador | String | Name of the professional who delivered the service | Juan Pérez | Operational metadata
+Punto de Atención | String | Service point where the orientation occurred | Sede Centro | Categorical
+Indicador_1 | Integer | Binary variable indicating compliance with Indicator 1 criteria | 1 | 1 = complies, 0 = does not comply
+Observaciones | String | Additional comments related to the record | Cumple con criterios establecidos | Free-text field
 
 ### Job opportunities registry:
 
