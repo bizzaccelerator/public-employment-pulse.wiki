@@ -1,0 +1,84 @@
+# 📊 Dataset Overview: Setting the Foundation for Your Data Project
+
+### Why Start with Your Dataset?
+Before diving into infrastructure and pipelines, understanding the data is crucial for making informed decisions about your architecture. Your data characteristics will influence everything from data handling to storage solutions to compute requirements.
+
+### What We'll Cover in This Overview
+This section will help you thoroughly analyze and document the dataset to ensure your pipelines are built on solid ground. We'll explore:
+
+## 1. Context
+
+- **Sources:** The datasets used are propietary resources provided by the public employment agency, using csv format. Some of them are directly downloaded from the public employment information system (SISE, in spanish) used nationwide in Colombia. Other files, are built and nurtured by the teams of the agency. Ranging from job seekers, to companies, to job positions managed, these files allows the directory to know how the operation in the employment agency is performing at each month. The data is collected from different repositories in the propietary cloud used by the agency. 
+
+- **Purpose:** These datasets are used to elaborate a data engineering solution that provides a dashboard which facilitates access to managerial indicators used at the agency. 
+- **Update Frequency:** Monthly.
+
+## 2. Datasets Summary
+
+The data files sourced are: 
+
+### Registries attended.
+
+- Records (rows): 16.829 rows, with aproximately 800 new registries added each month.
+- Features (columns): 34 columns.
+- Time Coverage: From 01/01/2024 to 31/12/2025. 
+- Granularity / Unit of Observation: each row represents farmer’s responses to a survey.
+- Format & Size: CSV, 6.221 kB.
+
+## 3. Schema (Data Dictionary)
+
+The data used is:
+
+| Column Name                     | Type                          | Description                                                       | Example Value                                                 | Notes                                            |
+| ------------------------------- | ----------------------------- | ----------------------------------------------------------------- | ------------------------------------------------------------- | ------------------------------------------------ |
+| No.                             | Integer                       | Sequential record identifier                                      | 1                                                             | Numeric index                                    |
+| Programa / Aliado (Si aplica)   | String                        | Program or institutional partner associated with the registration | PRESENCIAL                                                    | May contain null values                          |
+| Barrio donde vive               | String                        | Neighborhood of residence                                         | El Carmen                                                     | Free-text categorical                            |
+| Tipo Documento                  | String                        | Type of identification document                                   | Cédula de Ciudadanía                                          | Categorical                                      |
+| Número Documento                | String                        | Identification number of the registered person                    | 1043665968                                                    | Stored as text to preserve formatting            |
+| TIPO_REGISTRO                   | String                        | Type of registration performed                                    | Registro_nuevo                                                | Categorical                                      |
+| Nombres                         | String                        | First names of the registered individual                          | DAYANA CECILIA                                                | Typically uppercase                              |
+| Apellidos                       | String                        | Last names of the registered individual                           | PÉREZ SUÁREZ                                                  | Typically uppercase                              |
+| Celular                         | String                        | Mobile phone number                                               | 3235338963                                                    | May contain dashes or missing values             |
+| Teléfono                        | String                        | Landline phone number                                             | 6053852211                                                    | Stored as text                                   |
+| Canal de Registro               | String                        | Channel through which the registration was completed              | Autoregistro                                                  | Categorical                                      |
+| Edad                            | Float                         | Age in years at the time of registration                          | 21.0                                                          | Stored as float due to null handling             |
+| Rango_Edad                      | String                        | Age range category                                                | 18 - 28                                                       | Derived categorical variable                     |
+| Género                          | String                        | Gender of the registered individual                               | F                                                             | Categorical (e.g., F, M)                         |
+| Nivel de Estudio                | String                        | Highest level of education attained                               | Técnica Laboral                                               | Categorical                                      |
+| Título Homologado               | String                        | Certified or homologated academic degree                          | Técnico profesional en seguridad y salud en el trabajo        | Free-text field                                  |
+| Ciudad de Residencia            | String                        | City of residence                                                 | BARRANQUILLA                                                  | Typically uppercase                              |
+| Email                           | String                        | Email address of the registered individual                        | [[dayanaperez1003@gmail.com](mailto:dayanaperez1003@gmail.com)](mailto:dayanaperez1003@gmail.com) | Personally identifiable information (PII)        |
+| Fecha Registro                  | String (Datetime recommended) | Date and time of registration                                     | 01/01/2024 12:36:05 p. m.                                     | Should be converted to datetime format           |
+| Programa de Gobierno            | String                        | Government program linked to the registration                     | Generación empleo jóvenes (Estrategia Sacúdete)               | Repeated categorical values                      |
+| Condiciones Especiales          | String                        | Special conditions reported by the individual                     | Física                                                        | May relate to disability or vulnerability status |
+| Detalle Discapacidades          | String                        | Specific type of disability, if applicable                        | Física                                                        | Free-text categorical                            |
+| Situación Laboral               | String                        | Current employment status                                         | NO REGISTRA                                                   | Categorical                                      |
+| Agente Registra                 | String                        | Agent responsible for the registration                            | Autoregistro                                                  | Often matches registration channel               |
+| Fecha Actualización             | String (Datetime recommended) | Date and time of last record update                               | 01/01/2024 12:36:05 p. m.                                     | Should be converted to datetime format           |
+| % Hoja Vida                     | String                        | Resume completion status                                          | INCOMPLETA                                                    | Status indicator (not numeric percentage)        |
+| Prestador Anterior              | String                        | Previous service provider                                         | ALCALDÍA DE TOCANCIPÁ                                         | Institutional reference                          |
+| Fecha Cambio Prestador          | String (Datetime recommended) | Date of change of service provider                                | 02/01/2024 09:12:09 p. m.                                     | Should be converted to datetime format           |
+| Vereda/Localidad/Centro Poblado | String                        | Rural or local subdivision of residence                           | SOLEDAD                                                       | Geographic detail                                |
+| Pertenece A                     | String                        | Urban or rural classification                                     | Urbano                                                        | Binary categorical                               |
+| SISE_OFFLINE                    | String                        | Indicates whether the registration was performed offline          | NO                                                            | Binary categorical                               |
+| Mes                             | Integer                       | Month of registration                                             | 1                                                             | Values range from 1 to 12                        |
+| Año                             | Integer                       | Year of registration                                              | 2024                                                          | Values range from 2024 to 2026                   |
+| Punto Atención                  | String                        | Physical service point where the registration occurred            | Barrios San José                                              | Categorical variable                             |
+
+## 4. Data Quality Notes
+
+- Missing values: There is no missing data in the dataset.
+- Outliers: Please verify extremely high or extreamly low values in corn yield, Fertilizer amount and Acreage. 
+- Known issues: None.
+- Assumptions: All data was colected through a survey conducted at the household level, using mobile phones and trained enumerators.
+
+## 5. Example Records
+
+Some records in the dataset are the following examples:
+
+```
+TAITA TAVETA,fmr_65,Certificate,Male,36-45,7,corn,2,50,2,300,Manual,Rain,Credit groups,No,Yes,Radio,Private Provider,Phone Calls,Vernacular,-3.46,38.35
+TAITA TAVETA,fmr_77,Certificate,Male,36-45,7,corn,0.25,50,2,270,Manual,Rain,Credit groups,No,Yes,Radio,County Government,SMS text,Kiswahili,-3.31,38.4
+TAITA TAVETA,fmr_89,Certificate,Male,36-45,7,corn,3,251,2,270,Manual,Rain,Credit groups,No,Yes,Radio,Private Provider,Phone Calls,Vernacular,-3.41,38.37
+```
