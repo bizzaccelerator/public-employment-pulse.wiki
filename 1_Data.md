@@ -245,4 +245,4 @@ Observaciones | String | Additional comments regarding the placement | Ingreso i
 - Missing values: All datasets include null values. Validate for consistency.
 - Outliers: N/A.
 - Known issues: None.
-- Assumptions: All data was collected carefully from institutional repositories.
+- Assumptions: All data was collected carefully in spanish from institutional repositories.
