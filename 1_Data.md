@@ -1,4 +1,4 @@
-# 📊 Dataset Overview: Setting the Foundation for Your Data Project
+# 📊 Dataset Overview: Setting the Foundation for Your Project
 
 ### Why Start with Your Dataset?
 Before diving into infrastructure and pipelines, understanding the data is crucial for making informed decisions about your architecture. Your data characteristics will influence everything from data handling to storage solutions to compute requirements.
@@ -163,13 +163,80 @@ Observaciones | String | Additional comments related to the record | Cumple con 
 
 ### Job opportunities registry:
 
-
+| Column Name | Type | Description | Example Value | Notes
+-- | -- | -- | -- | --
+No. | Integer | Sequential record identifier | 1 | Numeric index
+Año | Integer | Year when the vacancy was published | 2024 | Temporal dimension (2024–2026)
+Mes | Integer | Month when the vacancy was published | 3 | Values from 1 to 12
+Fecha Publicación | String (Datetime recommended) | Date the vacancy was published | 15/03/2024 | Should be converted to datetime
+ID Vacante | String | Unique vacancy identifier | VAC-2024-00125 | Business key
+Empresa | String | Company offering the vacancy | CONSTRUCTORA ABC S.A.S | Free-text categorical
+NIT Empresa | String | Company tax identification number | 900123456-7 | Stored as text to preserve format
+Sector Económico | String | Economic sector of the company | Construcción | Categorical
+Cargo | String | Job title or position offered | Auxiliar Administrativo | Free-text categorical
+Número Vacantes | Integer | Number of positions available | 5 | Numeric measure
+Tipo Contrato | String | Type of employment contract | Término fijo | Categorical
+Nivel Educativo Requerido | String | Required educational level | Bachiller | Categorical
+Experiencia Requerida | String | Required work experience | 12 meses | Free-text or categorical
+Salario | String | Salary offered for the position | $1.300.000 | May require numeric cleaning
+Jornada | String | Work schedule | Tiempo completo | Categorical
+Modalidad Trabajo | String | Work modality (on-site, remote, hybrid) | Presencial | Categorical
+Municipio | String | Municipality where the job is located | Barranquilla | Geographic dimension
+Estado Vacante | String | Current status of the vacancy | Publicada | Categorical (e.g., Publicada, Cerrada)
+Canal Publicación | String | Channel through which the vacancy was published | SISE | Operational metadata
+Observaciones | String | Additional notes related to the vacancy | Requiere disponibilidad inmediata | Free-text field |
 
 ### Companies registered:
 
-
+| Column Name                | Type                          | Description                                                   | Example Value                                               | Notes                                         |
+| -------------------------- | ----------------------------- | ------------------------------------------------------------- | ----------------------------------------------------------- | --------------------------------------------- |
+| No.                        | Integer                       | Sequential record identifier                                  | 1                                                           | Numeric index                                 |
+| Fecha Registro             | String (Datetime recommended) | Date when the company was registered in the system            | 12/02/2025                                                  | Should be converted to datetime               |
+| Año                        | Integer                       | Year of registration                                          | 2025                                                        | Temporal dimension                            |
+| Mes                        | Integer                       | Month of registration                                         | 2                                                           | Values from 1 to 12                           |
+| Tipo Documento Empresa     | String                        | Type of company identification document                       | NIT                                                         | Categorical                                   |
+| Número Documento Empresa   | String                        | Company tax identification number                             | 900123456-7                                                 | Stored as text to preserve format             |
+| Razón Social               | String                        | Official registered company name                              | INDUSTRIAS DEL CARIBE S.A.S                                 | Free-text categorical                         |
+| Nombre Comercial           | String                        | Commercial or trade name of the company                       | INDUSCARIBE                                                 | May differ from legal name                    |
+| Sector Económico           | String                        | Economic sector of the company                                | Manufactura                                                 | Categorical                                   |
+| Actividad Económica (CIIU) | String                        | Main economic activity classification (CIIU code/description) | C1410 - Confección de prendas de vestir                     | Standardized classification                   |
+| Tamaño Empresa             | String                        | Company size classification                                   | Mediana                                                     | Categorical (Micro, Pequeña, Mediana, Grande) |
+| Municipio                  | String                        | Municipality where the company is located                     | Barranquilla                                                | Geographic dimension                          |
+| Dirección                  | String                        | Physical address of the company                               | Calle 45 # 20-15                                            | Free-text                                     |
+| Teléfono Empresa           | String                        | Contact phone number of the company                           | 6053852211                                                  | Stored as text                                |
+| Correo Electrónico         | String                        | Official company email address                                | [[contacto@induscaribe.com](mailto:contacto@induscaribe.com)](mailto:contacto@induscaribe.com) | Institutional contact                         |
+| Representante Legal        | String                        | Legal representative of the company                           | Carlos Martínez                                             | Personally identifiable information (PII)     |
+| Estado Registro            | String                        | Status of the company registration                            | Activo                                                      | Categorical (Activo/Inactivo)                 |
+| Canal Registro             | String                        | Channel through which the company registered                  | Plataforma Web                                              | Operational metadata                          |
+| Observaciones              | String                        | Additional notes related to the company                       | Documentación completa                                      | Free-text field                               |
 
 ### Candidates submitted:
+
+| Column Name | Type | Description | Example Value | Notes
+-- | -- | -- | -- | --
+No. | Integer | Sequential record identifier | 1 | Numeric index
+Año | Integer | Year of intermediation record | 2026 | Temporal dimension
+Mes | Integer | Month of intermediation record | 3 | Values from 1 to 12
+Fecha Intermediación | String (Datetime recommended) | Date when the placement/intermediation occurred | 18/03/2026 | Should be converted to datetime
+Tipo Documento | String | Type of identification document of the job seeker | Cédula de Ciudadanía | Categorical
+Número Documento | String | Identification number of the job seeker | 1043665968 | Stored as text to preserve formatting
+Nombres | String | First names of the placed individual | LAURA PAOLA | Typically uppercase
+Apellidos | String | Last names of the placed individual | GÓMEZ RIVERA | Typically uppercase
+Sexo | String | Gender of the job seeker | F | Categorical
+Edad | Integer | Age at the time of placement | 24 | Numeric
+Nivel Educativo | String | Highest level of education attained | Técnico | Categorical
+Barrio | String | Neighborhood of residence | Ciudadela 20 de Julio | Free-text categorical
+Municipio | String | Municipality of residence or employment | Barranquilla | Geographic dimension
+Empresa | String | Company where the job seeker was placed | SERVICIOS LOGÍSTICOS S.A.S | Free-text categorical
+NIT Empresa | String | Tax identification number of the company | 900456789-1 | Stored as text
+Cargo | String | Job position obtained | Auxiliar Logístico | Free-text categorical
+Tipo Contrato | String | Type of employment contract | Término fijo | Categorical
+Salario | String | Salary assigned to the placement | $1.300.000 | May require numeric cleaning
+Canal Intermediación | String | Channel through which intermediation was managed | Presencial | Operational metadata
+Profesional Gestor | String | Staff member responsible for the placement | Andrés Martínez | Operational metadata
+Punto Atención | String | Service point managing the placement | Sede Sur | Categorical
+Estado Colocación | String | Status of the placement process | Colocado | Categorical (e.g., Colocado, En proceso)
+Observaciones | String | Additional comments regarding the placement | Ingreso inmediato | Free-text field |
 
 
 ## 4. Data Quality Notes
