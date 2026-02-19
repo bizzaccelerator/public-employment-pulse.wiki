@@ -17,17 +17,65 @@ This section will help you thoroughly analyze and document the dataset to ensure
 
 The data files sourced are: 
 
-### Registries attended.
+### Registries attended:
 
-- Records (rows): 16.829 rows, with aproximately 800 new registries added each month.
+- Tittle: BD_Registro_2024_2025_2026_acumulado.xlsx
+- Records (rows): 16.829 rows, with aproximately 800 new registrations added each month.
 - Features (columns): 34 columns.
 - Time Coverage: From 01/01/2024 to 31/12/2025. 
-- Granularity / Unit of Observation: each row represents farmer’s responses to a survey.
-- Format & Size: CSV, 6.221 kB.
+- Granularity / Unit of Observation: Each row represents a job seeker who received attention at a given point in time, whether as a new registration or a follow-up visit at the agency.
+- Format & Size: XLSX, 6.221 kB.
+
+### Job placement Orientation:
+
+- Tittle: Registro de Orientación Ocupacional a Buscadores de Empleo 2026.xlsx
+- Records (rows): 4.661 rows, with aproximately 250 new registrations added each month.
+- Features (columns): 22 columns.
+- Time Coverage: From 01/01/2024 to 31/12/2025. 
+- Granularity / Unit of Observation: Each row represents a job seeker who attended a job placement orientation registered by psicologists.
+- Format & Size: XLSX, 1.270 kB.
+
+### Job placement Indicators:
+
+- Tittle: Indicadores_orientacion_SISE_2024-2025-2026.xlsx
+- Records (rows): 4.624 rows, with aproximately 250 new registrations added each month.
+- Features (columns): 26 columns.
+- Time Coverage: From 01/01/2024 to 31/12/2025. 
+- Granularity / Unit of Observation: Each row represents a job seeker who attended a job placement orientation reported into SISE.
+- Format & Size: XLSX, 1.453 kB.
+
+### Job opportunities registry:
+
+- Tittle: Vacantes_publicadas_2024-2025-2026.xlsx
+- Records (rows): 1.691 rows, with around 50 new registrations added each month.
+- Features (columns): 25 columns.
+- Time Coverage: From 01/01/2024 to 31/12/2025. 
+- Granularity / Unit of Observation: Each row represents a job seeker who attended a job placement orientation reported into SISE.
+- Format & Size: XLSX, 375 kB.
+
+### Companies registered:
+
+- Tittle: Empresas_registradas_co.xlsx
+- Records (rows): 1.275 rows, with around 7 new registrations added each month.
+- Features (columns): 23 columns.
+- Time Coverage: From 01/09/2013 to 31/12/2025. 
+- Granularity / Unit of Observation: Each row represents a newly registered company reported as a client in SISE.
+- Format & Size: XLSX, 265 kB.
+
+### Candidates submitted:
+
+- Tittle: Base de Intermediacion Laboral 2026.xlsx
+- Records (rows): 8.101 rows, with around 300 new registrations added each month.
+- Features (columns): 34 columns.
+- Time Coverage: From 01/01/2024 to 31/12/2025. 
+- Granularity / Unit of Observation: Each row represents a candidate’s CV submitted for a job interview, as reported by the organizational psychology team.
+- Format & Size: XLSX, 3.191 kB.
 
 ## 3. Schema (Data Dictionary)
 
-The data used is:
+The schema used found in each raw file is: 
+
+### Registries attended:
 
 | Column Name                     | Type                          | Description                                                       | Example Value                                                 | Notes                                            |
 | ------------------------------- | ----------------------------- | ----------------------------------------------------------------- | ------------------------------------------------------------- | ------------------------------------------------ |
@@ -48,7 +96,7 @@ The data used is:
 | Nivel de Estudio                | String                        | Highest level of education attained                               | Técnica Laboral                                               | Categorical                                      |
 | Título Homologado               | String                        | Certified or homologated academic degree                          | Técnico profesional en seguridad y salud en el trabajo        | Free-text field                                  |
 | Ciudad de Residencia            | String                        | City of residence                                                 | BARRANQUILLA                                                  | Typically uppercase                              |
-| Email                           | String                        | Email address of the registered individual                        | [[dayanaperez1003@gmail.com](mailto:dayanaperez1003@gmail.com)](mailto:dayanaperez1003@gmail.com) | Personally identifiable information (PII)        |
+| Email                           | String                        | Email address of the registered individual                        | dayanaperez1003@gmail.com | Personally identifiable information (PII)        |
 | Fecha Registro                  | String (Datetime recommended) | Date and time of registration                                     | 01/01/2024 12:36:05 p. m.                                     | Should be converted to datetime format           |
 | Programa de Gobierno            | String                        | Government program linked to the registration                     | Generación empleo jóvenes (Estrategia Sacúdete)               | Repeated categorical values                      |
 | Condiciones Especiales          | String                        | Special conditions reported by the individual                     | Física                                                        | May relate to disability or vulnerability status |
@@ -65,6 +113,46 @@ The data used is:
 | Mes                             | Integer                       | Month of registration                                             | 1                                                             | Values range from 1 to 12                        |
 | Año                             | Integer                       | Year of registration                                              | 2024                                                          | Values range from 2024 to 2026                   |
 | Punto Atención                  | String                        | Physical service point where the registration occurred            | Barrios San José                                              | Categorical variable                             |
+
+### Job placement Orientation:
+
+| Column Name            | Type                          | Description                                              | Example Value                                     | Notes                                     |
+| ---------------------- | ----------------------------- | -------------------------------------------------------- | ------------------------------------------------- | ----------------------------------------- |
+| Item                   | Integer                       | Sequential record identifier                             | 1                                                 | Numeric index                             |
+| Fecha de Orientación   | String (Datetime recommended) | Date when the occupational guidance session was provided | 15/01/2026                                        | Should be converted to datetime           |
+| Tipo Documento         | String                        | Type of identification document                          | Cédula de Ciudadanía                              | Categorical                               |
+| Número Documento       | String                        | Identification number of the job seeker                  | 1043665968                                        | Stored as text to preserve formatting     |
+| Nombres                | String                        | First names of the job seeker                            | JUAN CARLOS                                       | Typically uppercase                       |
+| Apellidos              | String                        | Last names of the job seeker                             | PÉREZ GÓMEZ                                       | Typically uppercase                       |
+| Sexo                   | String                        | Gender of the job seeker                                 | M                                                 | Categorical (M/F/Other)                   |
+| Edad                   | Integer                       | Age at the time of orientation                           | 29                                                | Numeric                                   |
+| Nivel Educativo        | String                        | Highest educational level attained                       | Técnico                                           | Categorical                               |
+| Barrio                 | String                        | Neighborhood of residence                                | Rebolo                                            | Free-text categorical                     |
+| Teléfono               | String                        | Contact phone number                                     | 3001234567                                        | Stored as text                            |
+| Correo Electrónico     | String                        | Email address                                            | [[juanperez@gmail.com](mailto:juanperez@gmail.com)](mailto:juanperez@gmail.com) | Personally identifiable information (PII) |
+| Estado Laboral         | String                        | Current employment status                                | Desempleado                                       | Categorical                               |
+| Tipo de Orientación    | String                        | Type of occupational guidance provided                   | Orientación Individual                            | Categorical                               |
+| Modalidad              | String                        | Modality of service (virtual/presential)                 | Presencial                                        | Categorical                               |
+| Profesional Orientador | String                        | Name of the guidance professional                        | María Rodríguez                                   | Operational metadata                      |
+| Punto de Atención      | String                        | Service point where orientation occurred                 | Sede Centro                                       | Categorical                               |
+| Observaciones          | String                        | Additional notes or comments                             | Requiere actualización de hoja de vida            | Free-text field                           |
+| Mes                    | Integer                       | Month of orientation                                     | 1                                                 | Values 1–12                               |
+| Año                    | Integer                       | Year of orientation                                      | 2026                                              | Temporal aggregation field                |
+
+### Job placement Indicators:
+
+
+
+### Job opportunities registry:
+
+
+
+### Companies registered:
+
+
+
+### Candidates submitted:
+
 
 ## 4. Data Quality Notes
 
