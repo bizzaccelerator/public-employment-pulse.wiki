@@ -1,16 +1,17 @@
 # 📊 Dataset Overview: Setting the Foundation for Your Project
 
 ### Why Start with Your Dataset?
-Before diving into infrastructure and pipelines, understanding the data is crucial for making informed decisions about your architecture. Your data characteristics will influence everything from data handling to storage solutions to compute requirements.
+Before diving into infrastructure and pipelines, it’s essential to understand the dataset. The characteristics of your data will shape decisions about architecture, influencing everything from data handling and storage solutions to compute requirements.
 
 ### What We'll Cover in This Overview
-This section will help you thoroughly analyze and document the dataset to ensure your pipelines are built on solid ground. We'll explore:
+This section guides you through a thorough analysis and documentation of the dataset to ensure your pipelines are built on a solid foundation. We’ll explore:
 
 ## 1. Context
 
-- **Sources:** The datasets used are propietary resources provided by the public employment agency, using csv format. Some of them are directly downloaded from the public employment information system (SISE, in spanish) used nationwide in Colombia. Other files, are built and nurtured by the teams of the agency. Ranging from job seekers, to companies, to job positions managed, these files allows the directory to know how the operation in the employment agency is performing at each month. The data is collected from different repositories in the propietary cloud used by the agency. 
+- **Sources:** The datasets used are proprietary resources provided by the public employment agency in CSV format. Some are directly downloaded from the nationwide public employment information system (SISE, in Spanish) used in Colombia. Other files are created and maintained by the agency’s teams. Covering job seekers, companies, and managed job positions, these datasets allow the agency’s leadership to monitor monthly operational performance. The data is collected from various repositories within the agency’s proprietary cloud environment. 
 
-- **Purpose:** These datasets are used to elaborate a data engineering solution that provides a dashboard which facilitates access to managerial indicators used at the agency. 
+- **Purpose:** These datasets support the development of a data engineering solution that delivers a dashboard, facilitating access to managerial indicators used by the agency.
+
 - **Update Frequency:** Monthly.
 
 ## 2. Datasets Summary
@@ -241,17 +242,7 @@ Observaciones | String | Additional comments regarding the placement | Ingreso i
 
 ## 4. Data Quality Notes
 
-- Missing values: There is no missing data in the dataset.
-- Outliers: Please verify extremely high or extreamly low values in corn yield, Fertilizer amount and Acreage. 
+- Missing values: All datasets include null values. Validate for consistency.
+- Outliers: N/A.
 - Known issues: None.
-- Assumptions: All data was colected through a survey conducted at the household level, using mobile phones and trained enumerators.
-
-## 5. Example Records
-
-Some records in the dataset are the following examples:
-
-```
-TAITA TAVETA,fmr_65,Certificate,Male,36-45,7,corn,2,50,2,300,Manual,Rain,Credit groups,No,Yes,Radio,Private Provider,Phone Calls,Vernacular,-3.46,38.35
-TAITA TAVETA,fmr_77,Certificate,Male,36-45,7,corn,0.25,50,2,270,Manual,Rain,Credit groups,No,Yes,Radio,County Government,SMS text,Kiswahili,-3.31,38.4
-TAITA TAVETA,fmr_89,Certificate,Male,36-45,7,corn,3,251,2,270,Manual,Rain,Credit groups,No,Yes,Radio,Private Provider,Phone Calls,Vernacular,-3.41,38.37
-```
+- Assumptions: All data was collected carefully from institutional repositories.
