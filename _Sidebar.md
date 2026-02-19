@@ -1,5 +1,5 @@
 - [Welcome!](Home)
 - [0. Pre‐requisites](0_Pre‐requisites)
 - [1. Data](1_Data)
-- [2. Infraestructure deployment](1_Infrastructure)
-- [3. Running the project](2_Code)
+- [2. Infraestructure deployment](2_Infrastructure)
+- [3. Running the project](3_Code)
