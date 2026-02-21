@@ -69,7 +69,7 @@ This main workflow is set in kestra as:
 
 ![example_workflow_topology](https://github.com/bizzaccelerator/public-employment-pulse/blob/main/assets/workflow_topology.png)
 
-_All workflows must be documented and executed individually._ Each YAML file represents a distinct process, and the steps outlined for one workflow should be repeated systematically for every other workflow in the project. This ensures consistency, traceability, and completeness across the entire data engineering solution, allowing each pipeline to be validated and maintained independently while contributing to the overall orchestration.
+**All workflows must be documented and executed individually.** Each YAML file represents a distinct process, and the steps outlined for one workflow should be repeated systematically for every other workflow in the project. This ensures consistency, traceability, and completeness across the entire data engineering solution, allowing each pipeline to be validated and maintained independently while contributing to the overall orchestration.
 
 ### Step 3: Upload Supporting Python Scripts
 
@@ -79,4 +79,4 @@ Load the [Python files](https://github.com/bizzaccelerator/public-employment-pul
 
 With the workflows defined, the datasets documented, and the orchestration strategy in place, we are fully prepared to execute the project. The foundation has been carefully laid out—ensuring consistency, reliability, and scalability across all processes. From here, the pipelines can run seamlessly, delivering the insights and indicators needed.
 
-_We are all set to run the project._
+**We are all set to run the project.**
