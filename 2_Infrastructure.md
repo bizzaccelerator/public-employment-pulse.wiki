@@ -113,7 +113,7 @@ terraform apply -var-file="variables.tfvars" -auto-approve
 
 ### This will provision:
 
-- GCS bucket for data and model artifacts.
+- GCS bucket for data and other artifacts.
 - Cloud SQL (Postgres) instance for metadata and staging data.
 - Cloud Run service – pgadmin4 (pgadmin==3.2.0) with Docker image from dockerhub.
 - Cloud Virtual Machine – Kestra (kestra==0.23.9) with automated migration script.
