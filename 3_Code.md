@@ -47,19 +47,19 @@ You're about to create the core automation that drives your DE pipelines:
 
 Before running the workflows, please register the following credentials:
 
-![Secrets](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/kv_store.png)
+![Secrets](https://github.com/bizzaccelerator/public-employment-pulse/blob/development/assets/kv_credentials.png)
 
 ### Step 1: Access Your Kestra Instance
 
 Navigate to your Kestra orchestrator running on the Google VM you deployed earlier or clicking to the _"kestra_url"_ obtained in the ternimal above. The service running should look like this:
 
-![kestra](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/services/kestra.png)
+![kestra](https://github.com/bizzaccelerator/public-employment-pulse/blob/development/assets/kestra_dashboard.png)
 
 ### Step 2: Create Workflow Definitions
 
-Now, is the time to upload the [workflows](https://github.com/bizzaccelerator/corn-yield-prediction/tree/main/scripts/workflows). In order to create the workflows, you should copy and paste individual files using the _create_ button at `flow` section:
+Now, is the time to upload the [workflows](https://github.com/bizzaccelerator/public-employment-pulse/tree/development/code_used/workflows). In order to create the workflows, you should copy and paste individual files using the _create_ button at `flow` section:
 
-![create_workflow_illustration](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/services/workflow_creation.png)
+![create_workflow_illustration](https://github.com/bizzaccelerator/public-employment-pulse/blob/development/assets/workflow_creation.png)
 
 Define your ML workflows using Kestra's YAML-based flow definitions as:
 
