@@ -46,6 +46,10 @@ infra_terraform /
 |- variables.tfvars
 |- outputs.tf
 |- modules /
+|  |- bigquery/
+|  |  |- main.tf
+|  |  |- variables.tf
+|  |  |- outputs.tf
 |  |- gcs/
 |  |  |- main.tf
 |  |  |- variables.tf
