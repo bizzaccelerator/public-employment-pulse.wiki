@@ -242,7 +242,7 @@ Observaciones | String | Additional comments regarding the placement | Ingreso i
 
 ## 4. Data Quality Notes
 
-- Missing values: All datasets include null values. Validation is done for consistency in each file.
+- Missing values: Null values were analyzed across all datasets, taking into account the specific nature of each file and relevant business considerations. Validation was performed to ensure consistency within each dataset.
 - Outliers: N/A.
 - Known issues: None.
 - Assumptions: All data was collected carefully in spanish from institutional repositories.
