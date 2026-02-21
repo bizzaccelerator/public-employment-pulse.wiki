@@ -1,14 +1,14 @@
 # 📊 Dataset Overview: Setting the Foundation for Your Project
 
 ### Why Start with Your Dataset?
-Before diving into infrastructure and pipelines, it’s essential to understand the dataset. The characteristics of your data will shape decisions about architecture, influencing everything from data handling and storage solutions to compute requirements.
+Before diving into infrastructure and pipelines, it’s essential to understand the data. The characteristics of your data will shape decisions about architecture, influencing everything from data handling and storage solutions to compute requirements.
 
 ### What We'll Cover in This Overview
-This section guides you through a thorough analysis and documentation of the dataset to ensure your pipelines are built on a solid foundation. We’ll explore:
+This section guides you through a thorough analysis and documentation of the datasets to ensure your pipelines are built on a solid foundation. We’ll explore:
 
 ## 1. Context
 
-- **Sources:** The datasets used are proprietary resources provided by the public employment agency in CSV format. Some are directly downloaded from the nationwide public employment information system (SISE, in Spanish) used in Colombia. Other files are created and maintained by the agency’s teams. Covering job seekers, companies, and managed job positions, these datasets allow the agency’s leadership to monitor monthly operational performance. The data is collected from various repositories within the agency’s proprietary cloud environment. 
+- **Sources:** The datasets used are proprietary resources provided by the public employment agency in XLSX format. Some are directly downloaded from the nationwide public employment information system (SISE, in Spanish) used in Colombia. Other files are created and maintained by the agency’s teams. Covering job seekers, companies, and managed job positions, these datasets allow the agency’s leadership to monitor monthly operational performance. The data is collected from various repositories within the agency’s proprietary cloud environment. 
 
 - **Purpose:** These datasets support the development of a data engineering solution that delivers a dashboard, facilitating access to managerial indicators used by the agency.
 
