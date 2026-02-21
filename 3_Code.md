@@ -57,7 +57,7 @@ Navigate to your Kestra orchestrator running on the Google VM you deployed earli
 
 ### Step 2: Create Workflow Definitions
 
-Now, is the time to upload the [workflows](https://github.com/bizzaccelerator/public-employment-pulse/tree/development/code_used/workflows). In order to create the workflows, you should copy and paste individual files using the _create_ button at `flow` section:
+Now, is the time to upload the [workflows](https://github.com/bizzaccelerator/public-employment-pulse/tree/development/code_used/workflows). In order to create the workflows, you may upload the yaml files using the `Import` or you copy and paste individual files using the _create_ button at `flow` section:
 
 ![create_workflow_illustration](https://github.com/bizzaccelerator/public-employment-pulse/blob/development/assets/workflow_creation.png)
 
