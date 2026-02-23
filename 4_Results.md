@@ -23,6 +23,8 @@ After running your Kestra workflows, this section presents the comprehensive res
 
 ## What Changed After Deployment
 
+This is a summary of main changes obtained:
+
 | Dimension | Before | After |
 |---|---|---|
 | Reporting effort | ~24 hours of manual work | Fully automated, available monthly |
@@ -33,8 +35,6 @@ After running your Kestra workflows, this section presents the comprehensive res
 | Metric consistency | Inconsistent across teams | Single source of truth |
 
 Raw, fragmented operational data became structured analytical data marts. Manual reporting became an automated pipeline. Inconsistent metrics became a unified, governed semantic layer.
-
----
 
 ## Engineering Decisions & Trade-offs
 
@@ -60,4 +60,4 @@ Parquet is a columnar file format that dramatically reduces storage size versus 
 
 Manual cloud resource creation is error-prone, undocumented, and impossible to replicate reliably. Terraform allows the entire GCS bucket, BigQuery dataset, and Compute Engine configuration to be defined as code, version-controlled in Git, and deployed or destroyed in a single command. This is a non-negotiable practice for production-grade data infrastructure.
 
----
+
