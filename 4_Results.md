@@ -11,18 +11,11 @@ After running your Kestra workflows, this section presents the comprehensive res
 * ****Raw data lacked validation****, resulting in error rates above 15% and frequent rework
 * ****Decision-making**** relied on static reports with limited insight, often compromised by manual data handling errors and delayed updates
 
-### After Implementation
+### After Implementation - Transformation & Results
 
-* A **fully automated pipeline** now delivers curated datasets monthly, eliminating repetitive manual work and improving consistency over time
-* A centralized data warehouse enables **standardized KPI calculation** across all units
-* Embedded validation rules **reduced data errors** by over 90%, removing the risk of human error in reporting
-* Decision-makers access reliable dashboards from any device — mobile or desktop — via the web, cutting reporting time from days to **minutes** and ensuring accuracy
-* Established a **single source of truth** for employment intermediation analytics
-
-### Impact
-
-* **Efficiency:** Reporting cycle time reduced by 95%
-* **Quality:** Data accuracy improved from 85% to 98%
-* **Adoption:** Over 40 staff members now use dashboards for their operations
-* **Policy Insight:** Enabled the Mayor’s Office to track employment programs with proper visibility, strengthening accountability and resource allocation
+* A **fully automated pipeline** now delivers curated datasets **monthly**, eliminating repetitive manual work and **reducing reporting cycle time by 90%**
+* A centralized data warehouse enables **standardized KPI calculation across all units**, ensuring consistency and comparability over time
+* Embedded validation rules reduced data errors by over 90%, **improving overall accuracy from 85% to 98%** and eliminating human error in reporting
+* Decision-makers access **reliable dashboards from any device — mobile or desktop — via the web**, cutting **reporting time from days to minutes** and boosting adoption among 40+ staff members
+* Established **a single source of truth for employment intermediation analytics**, enabling the Mayor’s Office to track employment programs with near accurate visibility, strengthening accountability and resource allocation
 
