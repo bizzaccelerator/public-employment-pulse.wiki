@@ -242,6 +242,7 @@ Kestra provides native observability for all pipeline executions:
 - **Failure visibility**: failed executions are surfaced in the Kestra UI with full stack traces for rapid diagnosis
 - **Retry mechanisms**: pipelines are configured with retry logic for transient failures (network timeouts, GCS write errors)
 - **Per-source isolation**: each of the three data source pipelines runs independently — a failure in one does not cascade to others
+- **Alerting via g-mail** on pipeline failures was added to ensure on-time monitoring
 
 ### Data Quality Monitoring
 
