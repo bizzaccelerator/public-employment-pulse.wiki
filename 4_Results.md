@@ -13,7 +13,7 @@ After running your Kestra workflows, this section presents the comprehensive res
 * ****Raw data lacked validation****, resulting in error rates above 15% and frequent rework
 * ****Decision-making**** relied on static reports with limited insight, often compromised by manual data handling errors and delayed updates
 
-### Transformation & Results - After Implementation
+### Transformation & Results After Implementation
 
 * A **fully automated pipeline** now delivers curated datasets **monthly**, eliminating repetitive manual work and **reducing reporting cycle time by 90%**
 * A centralized data warehouse enables **standardized KPI calculation across all units**, ensuring consistency and comparability over time
