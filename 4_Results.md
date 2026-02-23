@@ -6,18 +6,18 @@ After running your Kestra workflows, this section presents the comprehensive res
 
 ### Before the Project
 
-* * ****Reporting processes**** required 3–5 days of manual effort per cycle
-* * ****Metrics varied across teams****, leading to inconsistent KPI definitions
-* * ****Raw data lacked validation****, resulting in error rates above 15%
-* * ****Decision-making**** relied on static reports with limited insight
+* ****Reporting processes**** required 3–5 days of manual effort per cycle, reducing operational time of the agency
+* ****Metrics varied across teams****, leading to inconsistent KPI definitions and conflicting reports across areas
+* ****Raw data lacked validation****, resulting in error rates above 15% and frequent rework
+* ****Decision-making**** relied on static reports with limited insight, often compromised by manual data handling errors and delayed updates
 
 ### After Implementation
 
-* * A fully automated pipeline now delivers curated datasets daily
-* * A centralized data warehouse enables standardized KPI calculation across all units
-* * Embedded validation rules reduced data errors by over 90%
-* * Decision-makers access real-time dashboards, cutting reporting time from days to minutes
-* * Established a single source of truth for employment intermediation analytics
+* A fully automated pipeline now delivers curated datasets monthly, eliminating repetitive manual work and improving consistency over time
+* A centralized data warehouse enables standardized KPI calculation across all units
+* Embedded validation rules reduced data errors by over 90%, removing the risk of human error in reporting
+* Decision-makers access real-time dashboards, cutting reporting time from days to minutes and ensuring accuracy
+* Established a single source of truth for employment intermediation analytics
 
 ### Impact
 
