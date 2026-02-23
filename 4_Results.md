@@ -21,3 +21,43 @@ After running your Kestra workflows, this section presents the comprehensive res
 * Decision-makers access **reliable dashboards from any device — mobile or desktop — via the web**, cutting **reporting time from days to minutes** and boosting adoption among 40+ staff members
 * Established **a single source of truth for employment intermediation analytics**, enabling the Mayor’s Office to track employment programs with near accurate visibility, strengthening accountability and resource allocation
 
+## What Changed After Deployment
+
+| Dimension | Before | After |
+|---|---|---|
+| Reporting effort | ~24 hours of manual work | Fully automated, available monthly |
+| Data freshness | Ad hoc, days-old snapshots | Daily refresh with same-day data |
+| Data sources unified | 0 (siloed) | 6 integrated sources |
+| Dashboard availability | Inexistent | Live, interactive Looker Studio dashboard |
+| Query performance | Raw Excel lookup (minutes) | BigQuery optimized queries (seconds) |
+| Metric consistency | Inconsistent across teams | Single source of truth |
+
+Raw, fragmented operational data became structured analytical data marts. Manual reporting became an automated pipeline. Inconsistent metrics became a unified, governed semantic layer.
+
+---
+
+## Engineering Decisions & Trade-offs
+
+This section reflects the reasoning behind the key architectural choices made throughout the project.
+
+### Why Google BigQuery over PostgreSQL?
+
+PostgreSQL is an excellent transactional database, but it is not built for analytical workloads at scale. BigQuery is a serverless, columnar analytical engine that requires no infrastructure management, scales automatically, and supports partitioned and clustered tables out of the box. For a public sector project where compute costs and maintenance burden matter, BigQuery's pay-per-query model and zero-ops nature make it the right fit over a self-managed relational database.
+
+### Why dbt Instead of Plain SQL Transformations?
+
+SQL alone has no concept of version control, testing, documentation, or dependency management. dbt brings software engineering discipline to data transformation: models are modular and reusable, the dependency DAG is explicit, automated tests enforce data quality, and documentation is generated alongside the code. This is especially valuable in a public sector context where auditability and reproducibility are not optional.
+
+### Why Containerized Orchestration with Docker + Kestra?
+
+Containerization ensures that the Python data processing logic runs identically across development and production environments, eliminating "works on my machine" failures. Kestra provides a modern, YAML-driven orchestration framework that is more lightweight and easier to self-host than Airflow while still offering robust scheduling, retry logic, and observability. Packaging pipelines inside Docker containers means every pipeline execution is reproducible and portable.
+
+### Why Parquet Format in the Data Lake?
+
+Parquet is a columnar file format that dramatically reduces storage size versus raw Excel/CSV and enables predicate pushdown during reads. This means only the relevant columns are scanned when loading data into BigQuery, reducing both cost and latency in the ingestion layer.
+
+### Why Terraform for Infrastructure?
+
+Manual cloud resource creation is error-prone, undocumented, and impossible to replicate reliably. Terraform allows the entire GCS bucket, BigQuery dataset, and Compute Engine configuration to be defined as code, version-controlled in Git, and deployed or destroyed in a single command. This is a non-negotiable practice for production-grade data infrastructure.
+
+---
