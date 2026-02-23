@@ -21,7 +21,7 @@ After running your Kestra workflows, this section presents the comprehensive res
 * Decision-makers access **reliable dashboards from any device — mobile or desktop — via the web**, cutting **reporting time from days to minutes** and boosting adoption among 40+ staff members
 * Established **a single source of truth for employment intermediation analytics**, enabling the Mayor’s Office to track employment programs with near accurate visibility, strengthening accountability and resource allocation
 
-## What Changed After Deployment
+## I. What Changed After Deployment
 
 This is a summary of main changes obtained:
 
@@ -60,7 +60,7 @@ Parquet is a columnar file format that dramatically reduces storage size versus 
 
 Manual cloud resource creation is error-prone, undocumented, and impossible to replicate reliably. Terraform allows the entire GCS bucket, BigQuery dataset, and Compute Engine configuration to be defined as code, version-controlled in Git, and deployed or destroyed in a single command. This is a non-negotiable practice for production-grade data infrastructure.
 
-## Data Pipeline Performance Metrics
+## II. Data Pipeline Performance Metrics
 
 ### Integration Overview
 
@@ -98,5 +98,34 @@ Manual cloud resource creation is error-prone, undocumented, and impossible to r
 | Infrastructure as Code | Terraform |
 | Processing language | Python |
 
+## III. Data Quality Improvements
+
+### Cleaning & Validation Strategy
+
+Each of the three data sources passes through a dedicated Kestra pipeline that applies the following quality controls before loading into BigQuery:
+
+- **Schema validation** enforced at the staging layer — every file must conform to expected column types and names before proceeding
+- **Duplicate detection and removal** applied per source during Python-based cleaning logic
+- **Null value handling** for critical fields (e.g., citizen ID, registration date, placement status)
+- **Standardized date formats** across all sources, normalizing inconsistencies from manual Excel entry
+- **Data type casting** to ensure numeric, date, and categorical fields align with BigQuery schema definitions
+
+### dbt Testing Layer
+
+dbt's built-in testing framework enforces data integrity at the transformation layer:
+
+- `not_null` tests on primary keys and critical dimensions
+- `unique` tests to prevent duplicated records in marts
+- `accepted_values` tests on categorical fields (e.g., gender, employment status, sector)
+- Referential integrity checks between fact and dimension tables
+
+### Architecture-Level Quality Controls
+
+| Control | Implementation |
+|---|---|
+| Schema validation | Enforced in Kestra pipeline before BigQuery load |
+| Partition enforcement | BigQuery tables partitioned by transfer date, preventing full scans |
+| Staging isolation | Raw data never queried directly — always accessed through staged models |
+| Single source of truth | All downstream dashboards read exclusively from dbt-generated marts |
 
 
