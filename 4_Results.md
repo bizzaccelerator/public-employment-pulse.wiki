@@ -216,7 +216,7 @@ An interactive, live version of the dashboard is available at:
 
 **Registry Section — Citizen Registration Analytics**
 
-![Registry section](assets/dashboard-registries.png)
+![Registry section](https://github.com/bizzaccelerator/public-employment-pulse/blob/main/assets/dashboard-registries.png)
 
 *Disaggregated views of citizen registrations by date, gender, vulnerability status, and origin.*
 
