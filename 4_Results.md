@@ -60,4 +60,43 @@ Parquet is a columnar file format that dramatically reduces storage size versus 
 
 Manual cloud resource creation is error-prone, undocumented, and impossible to replicate reliably. Terraform allows the entire GCS bucket, BigQuery dataset, and Compute Engine configuration to be defined as code, version-controlled in Git, and deployed or destroyed in a single command. This is a non-negotiable practice for production-grade data infrastructure.
 
+## Data Pipeline Performance Metrics
+
+### Integration Overview
+
+| Metric | Value |
+|---|---|
+| Data sources integrated | 6 (Citizen Registrations, Psychological Support Services (3 different sources), Companies Registered, Job Placement Records) |
+| Source format | Excel (.xlsx) files, updated daily by staff |
+| Staging format | Parquet (columnar, compressed) |
+| Storage layer | Google Cloud Storage (GCS) — partitioned by month |
+| Warehouse | Google BigQuery — partitioned by transfer date |
+| Transformation layer | dbt models (staging → marts) |
+| Orchestrator | Kestra — one dedicated pipeline per data source |
+
+### Operational Performance
+
+| Metric | Before | After |
+|---|---|---|
+| Data refresh cadence | Manual, irregular | Automated — monthly |
+| Report build time | ~24 hours | < 5 minutes |
+| Data latency (raw → dashboard) | Days | Same-day |
+| Pipeline execution | Manual human effort | Orchestrated DAG runs (Kestra) |
+| Infrastructure provisioning | Manual clicks in on-premise solution | Terraform IaC (reproducible) |
+
+### Technology Stack
+
+| Layer | Tool |
+|---|---|
+| Compute | Google Compute Engine |
+| Data Lake | Google Cloud Storage |
+| Data Warehouse | Google BigQuery |
+| Orchestration | Kestra |
+| Transformation | dbt (Data Build Tool) |
+| Visualization | Looker Studio |
+| Containerization | Docker |
+| Infrastructure as Code | Terraform |
+| Processing language | Python |
+
+
 
