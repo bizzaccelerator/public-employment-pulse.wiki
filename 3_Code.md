@@ -87,13 +87,13 @@ You're about to connect your BigQuery data warehouse to Looker Studio and create
 
 Before creating the dashboard, confirm the following are in place:
 
-- Your Google account has access to [[Looker Studio](https://lookerstudio.google.com/)](https://lookerstudio.google.com/)
+- Your Google account has access to [Looker Studio](https://lookerstudio.google.com/)
 - The pipeline has been executed at least once and data is available in BigQuery
 - Your account holds at minimum the `BigQuery Data Viewer` and `BigQuery Job User` IAM roles on your GCP project
 
 ### Step 1: Create a New Report
 
-Navigate to [https://lookerstudio.google.com/](https://lookerstudio.google.com/) and sign in with your Google account. On the home screen, click **"Create"** → **"Report"**. You will immediately be prompted to add a data source. Proceed to Step 2.
+Navigate to [Looker](https://lookerstudio.google.com/) and sign in with your Google account. On the home screen, click **"Create"** → **"Report"**. You will immediately be prompted to add a data source. Proceed to Step 2.
 
 ### Step 2: Connect Your BigQuery Tables
 
