@@ -79,10 +79,6 @@ Load the [Python files](https://github.com/bizzaccelerator/public-employment-pul
 
 In this section, you'll find an overview of how Looker Studio serves as the visualization layer of the data engineering solution—connecting directly to the curated BigQuery tables produced by the pipeline, and turning processed data into an interactive, shareable dashboard. It highlights the role of reporting in making the insights accessible to end users without requiring direct access to the underlying infrastructure.
 
-### Overview: What You'll Build
-
-You're about to connect your BigQuery data warehouse to Looker Studio and create the reporting layer that makes your pipeline's output actionable:
-
 ### Step 0: Verify Prerequisites
 
 Before creating the dashboard, confirm the following are in place:
