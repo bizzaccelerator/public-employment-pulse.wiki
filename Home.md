@@ -8,7 +8,7 @@ Welcome to the documentation hub of this **Data Engineering project** — a comp
 
 Here, you’ll find a clear roadmap that takes you from the foundational setup to the final analytical insights. Whether you are a data scientist, engineer, or policymaker interested in the project’s impact, this documentation aims to provide transparency, clarity, and practical understanding of every stage in the process.
 
-The wiki is structured to help you navigate efficiently:
+The wiki is structured to help you navigate efficiently though:
 
 - _Pre‐requisites:_ Learn what you need to get started — tools, environments, and configurations.
 - _About the Data:_ Explore the dataset, its structure, and the insights that drive the model.
