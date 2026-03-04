@@ -16,6 +16,7 @@ After running your Kestra workflows, this section presents the comprehensive res
 ### Transformation & Results After Implementation
 
 * A **fully automated pipeline** now delivers curated datasets **monthly**, eliminating repetitive manual work and **reducing reporting cycle time by 90%**
+* Reduced the estimated monthly operational cost associated with collaborator labor time **from COP 700,000 to approximately COP 22,000 by automating data ingestion, transformation, and reporting processes. This represents a ~96.8% reduction** in recurring personnel effort, allowing the Mayor’s Office of Barranquilla to reallocate technical and administrative staff toward higher-value strategic initiatives, strengthening evidence-based decision-making while promoting responsible and efficient use of public resources.
 * A centralized data warehouse enables **standardized KPI calculation across all units**, ensuring consistency and comparability over time
 * Embedded validation rules reduced data errors by over 90%, **improving overall accuracy from 85% to 98%** and eliminating human error in reporting
 * Decision-makers access **reliable dashboards from any device — mobile or desktop — via the web**, cutting **reporting time from days to minutes** and boosting adoption among 40+ staff members
